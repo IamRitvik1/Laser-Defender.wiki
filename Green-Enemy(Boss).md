@@ -1,0 +1,1 @@
+It is very tanky and its bullet speed and strength is great. It gives score of 7500

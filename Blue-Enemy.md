@@ -1,0 +1,1 @@
+Blue enemy is the easiest enemy to beat. It has a score of 20.

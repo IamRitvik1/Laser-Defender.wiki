@@ -1,0 +1,1 @@
+It has fast, strong bullets but has low health. It has 100 score which is the most score except for the boss (Green enemy)

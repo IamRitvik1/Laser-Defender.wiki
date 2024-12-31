@@ -1,0 +1,1 @@
+The orange enemy gives a score of 35 and is common. It has basic enemy attack speed and health
